@@ -15,6 +15,8 @@ Questa guida spiega come visualizzare la glicemia su uno smartwatch **Wear OS** 
 
 > ⚠️ **Attenzione**: Non funziona con FSL2 senza MiaoMiao/Bubble.
 
+> ⚠️ **Attenzione**: dalla versione `2026.11.20` xDrip non supporta più Bubble e Bubble mini: con un Bubble questa guida non funziona più.
+
 ---
 
 ## 1. Installa xDrip sullo smartwatch

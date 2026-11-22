@@ -2,6 +2,8 @@
 
 ⚠️ **Attenzione**: non ci sono riscontri positivi con gli ultimi sensori FSL2 e FSL2+.
 
+> ⚠️ **Attenzione**: dalla versione `2026.11.20` xDrip non supporta più Bubble e Bubble mini. Con un Bubble questa guida non funziona più: usa un MiaoMiao oppure un'altra soluzione.
+
 > ℹ️ **Nota**: In alternativa, puoi collegare xDrip direttamente al FSL 2 (vedi la [guida al collegamento diretto](./l2-xdrip-collegamento-diretto)), ma potrebbe interferire con l'app ufficiale e non funziona su tutti i telefoni. Puoi anche usare  Juggluco per leggere il sensore e poi inviare la glicemia a xDrip.
 
 Questa guida spiega come continuare a usare xDrip con un dispositivo ponte (MiaoMiao o Bubble) dopo aver cambiato sensore da FSL 1 a FSL 2.

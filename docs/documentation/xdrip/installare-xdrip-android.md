@@ -266,7 +266,7 @@ Una volta installato xDrip, devi indicare da dove arriveranno i valori di glicem
 
 | Sensore o servizio Cloud:                        | Sorgente da scegliere:                                |
 | ------------------------------------------------ | ----------------------------------------------------- |
-| FSL con MiaoMiao, Bubble o Blucon                | **Libre - Dispositivo Bluetooth**                     |
+| FSL con MiaoMiao o Blucon                        | **Libre - Dispositivo Bluetooth**                     |
 | FSL2 collegamento diretto                        | **Libre - Dispositivo Bluetooth**                     |
 | FSL2 app patchata / Juggluco                     | **Libre - Libre2 app**                                |
 | Dexcom G6/ONE/G7/ONE+ diretto **(solo esperti)** | **Dex**                                               |
@@ -299,7 +299,11 @@ Se vuoi collegare xDrip direttamente a un sensore Dexcom, scegli **Dex**:
 
 ![](images/installare-xdrip-android/image_036.png)
 
-Per **Libre** con una zecca (miaomiao, Bubble, ...): seleziona Dispositivo Bluetooth.
+Per **Libre** con una zecca (miaomiao, ...): seleziona Dispositivo Bluetooth.
+
+> ⚠️ **Attenzione**: dalla versione `2026.11.20` xDrip non supporta più Bubble e Bubble mini.
+
+> ℹ️ **Nota**: dalla versione `2026.11.21` nel gruppo **Libre** c'è anche la sorgente **Li3**, che collega xDrip direttamente a un dispositivo Li3 tramite NFC e Bluetooth.
 
 Se vuoi usare xDrip che riceve i dati da Juggluco: seleziona Libre2 app.
 

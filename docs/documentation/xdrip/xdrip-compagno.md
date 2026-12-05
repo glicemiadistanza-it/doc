@@ -9,7 +9,7 @@ Questa guida spiega come usare xDrip insieme all'app ufficiale del tuo sensore C
 - Diabeloop DBLG2 (dalla versione `2026.10.02`)
 - Eversense
 - Microtech AiDEX, LinX Vista, Equil G, GlucoRx Vixxa
-- Ottai, CareSens, Sinocare iCan, Vitatok, Glucotech, SiSensing Eco
+- Ottai, Pasta, CareSens, Sinocare (iCan e altre app), Vitatok, Glucotech, SiSensing (Eco e Companion)
 
 Con le app Omnipod 5 e MiniMed Mobile xDrip legge dalla notifica anche l'insulina attiva (IoB), quando è disponibile.
 

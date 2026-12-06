@@ -280,16 +280,4 @@ Se vuoi ricevere la glicemia anche in xDrip (ad esempio per un smartwatch):
 
 ![](images/dexcom-g6-g7-app-modificata/image_060.png)
 
-4. In xDrip, imposta questo telefono come **master** — così potrai usare un altro telefono come follower senza dipendere dai server Dexcom. Apri di nuovo il menu di xDrip...
-
-![](images/Menu-Impostazioni.png)
-
-...vai in **Impostazioni** e cerca **Impostazioni xDrip+ Sync**...
-
-![](images/dexcom-g6-g7-app-modificata/image_062.png)
-
-...e abilita **Imposta come Telefono Principale**:
-
-![](images/dexcom-g6-g7-app-modificata/image_063.png)
-
-Per impostare un altro telefonino come follower, vedi la guida [xDrip Follower](./masterfollower.md).
+4. In xDrip, imposta questo telefono come **master** — così potrai usare un altro telefono come follower senza dipendere dai server Dexcom. Per impostare il master e collegare un altro telefonino come follower, segui la guida [Creare un follower xDrip con xDrip Sync](./masterfollower.md).

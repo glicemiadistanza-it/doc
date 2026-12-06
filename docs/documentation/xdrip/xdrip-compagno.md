@@ -82,22 +82,10 @@ Con xDrip attivo puoi inviare la glicemia direttamente a diversi smartwatch:
 
 ## 6. Imposta come master (opzionale ma consigliato)
 
-In xDrip vai in **Impostazioni → xDrip Sync → Imposta come master**. Così, se i server del fornitore (Dexcom, CareLink, ecc.) hanno problemi, potrai usare un altro telefono o un xDrip come follower locale senza dipendere da internet.
+Imposta questo telefono come **master** di xDrip Sync. Così, se i server del fornitore (Dexcom, CareLink, ecc.) hanno problemi, potrai usare un altro telefono con xDrip come follower senza dipendere da quei server. Trovi i passaggi nella guida [Creare un follower xDrip con xDrip Sync](masterfollower.md#_2-imposta-il-master).
 
 ## 7. Condividi le letture con altri dispositivi (opzionale)
 
 Puoi condividere la glicemia con altri telefoni senza passare dai server del fornitore:
-- **xDrip Sync:** condivisione diretta tra telefoni Android
+- **xDrip Sync:** condivisione diretta tra telefoni Android. Segui la guida [Creare un follower xDrip con xDrip Sync](masterfollower.md)
 - **Nightscout:** piattaforma cloud per il monitoraggio a distanza
-
-Apri il menu di xDrip:
-
-![](images/Menu-Impostazioni.png)
-
-Vai in **Impostazioni** e scorri fino a **XDRIP+ IMPOSTAZIONI EXTRA**:
-
-![](images/xdrip-compagno/image_013.png)
-
-Apri **Impostazioni xDrip+ Sync** per attivare **Imposta come Telefono Principale** e vedere la **Chiave di sicurezza del Gruppo** da usare per collegare eventuali telefoni follower:
-
-![](images/xdrip-compagno/image_014.png)

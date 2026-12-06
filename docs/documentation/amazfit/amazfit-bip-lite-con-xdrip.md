@@ -54,7 +54,7 @@ Installa il file `.apk` autorizzando l'installazione da sorgente sconosciuta e c
 3. Verifica gli allarmi e riabbina sensore/trasmettitore se necessario.
 
 **Configura la sorgente dati (per follower):**
-- **Follower xDrip Sync:** in **Dati hardware di origine**, scegli **xDrip Sync Follower**.
+- **Follower xDrip Sync:** segui la guida [Creare un follower xDrip con xDrip Sync](../xdrip/masterfollower.md).
 - **Follower Dexcom Share:** scegli **Dex Share Follower** (mai "Dexcom G5/G6" che collegherebbe al sensore).
 - **Follower Nightscout:** in **Impostazioni**, inserisci l'URL del tuo sito in **Nightscout Follow URL** (es. [`https://miosito.azurewebsites.net`](https://miosito.azurewebsites.net)).
 

@@ -313,7 +313,7 @@ Se vuoi sapere cos'era LibreAlarm: è un progetto ormai [archiviato](https://git
 
 Se scegli **Other**, trovi altri sensori e soluzioni.
 
-xDrip Sync Follower per seguire un telefonino xDrip master.
+xDrip Sync Follower per seguire un telefonino xDrip master: vedi la guida [Creare un follower xDrip con xDrip Sync](masterfollower.md).
 
 Medtrum è obsoleto: non funziona con i sensori moderni.
 

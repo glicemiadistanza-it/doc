@@ -5,15 +5,9 @@ alla pagina corrispondente del sito VitePress. Le chiavi sono gli slug (senza `/
 i valori sono le route del nuovo sito **senza** `base` (es. `/documentation/nightscout/nightscoutgooglecloud`;
 `/` = home). Le chiavi che iniziano con `_` sono commenti.
 
-Stato: **fase 1 — solo mappa, in revisione**. Non è ancora usata dalla build.
-Nella fase 2 (spostamento del dominio) verranno aggiunti:
-
-1. un hook `buildEnd` in `docs/.vitepress/config.mts` che, per ogni voce, genera `dist/<slug>/index.html`
-   (stub con `<meta http-equiv="refresh" content="0; url=…">` + `<link rel="canonical">` + `location.replace`);
-2. una pagina 404 personalizzata che usa la stessa mappa e gestisce i vecchi link `…github.io/doc/…`;
-3. rinomina del repo in `glicemiadistanza-it.github.io`, `base: '/'`, `docs/public/CNAME`, DNS.
-
-Il piano completo è in `C:\Users\patri\.claude\plans\i-want-to-migrate-declarative-abelson.md`.
+Stato: **in uso dalla build**. L'hook `buildEnd` in `docs/.vitepress/config.mts` genera, per ogni voce,
+`dist/<slug>/index.html` (stub con `<meta http-equiv="refresh">` + `<link rel="canonical">` + `location.replace`).
+Il canonical e la sitemap usano la costante `SITE_URL` dello stesso file.
 
 ## Verifica della mappa
 

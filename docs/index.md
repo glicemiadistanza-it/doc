@@ -254,7 +254,7 @@ const guides = [
   href: './documentation/xdrip/dexcom-xdrip-on-wear-watch' },
 { section: 'watch',
   title: 'Dexcom G7 diretto su Galaxy Watch',
-  sub: 'Il G7 trasmette all'orologio con Juggluco, anche senza telefono vicino',
+  sub: "Il G7 trasmette all'orologio con Juggluco, anche senza telefono vicino",
   sensors: ['dexcom'],
   os: ['android'],
   href: './documentation/juggluco/juggluco-g7-wearos-diretto' },

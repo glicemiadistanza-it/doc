@@ -1,4 +1,54 @@
 import { defineConfig } from 'vitepress'
+import fs from 'node:fs'
+import path from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+// Indirizzo pubblico definitivo del sito (usato per sitemap e canonical dei redirect).
+const SITE_URL = 'https://www.glicemiadistanza.it'
+
+// Vecchi slug WordPress -> nuove pagine. Vedi REDIRECTS.md.
+const redirectsFile = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../redirects.json')
+
+function escapeHtml(s: string) {
+  return s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+}
+
+// Per ogni voce di redirects.json genera dist/<slug>/index.html, cosi' i vecchi
+// indirizzi https://www.glicemiadistanza.it/<slug>/ portano alla nuova pagina.
+function writeRedirectStubs(outDir: string) {
+  const map = JSON.parse(fs.readFileSync(redirectsFile, 'utf-8')) as Record<string, string>
+  let count = 0
+  for (const [slug, route] of Object.entries(map)) {
+    if (slug.startsWith('_')) continue
+    const stub = path.join(outDir, slug, 'index.html')
+    if (fs.existsSync(stub)) continue // esiste gia' una pagina vera a questo indirizzo
+    // Se esiste anche <slug>.html, punta al file per evitare un giro di redirect.
+    const target = fs.existsSync(path.join(outDir, slug + '.html')) && route === '/' + slug ? route + '.html' : route
+    const href = escapeHtml(target)
+    const canonical = escapeHtml(SITE_URL + route)
+    fs.mkdirSync(path.dirname(stub), { recursive: true })
+    fs.writeFileSync(
+      stub,
+      `<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Pagina spostata</title>
+<link rel="canonical" href="${canonical}">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=${href}">
+<script>location.replace(${JSON.stringify(target)} + location.hash)</script>
+</head>
+<body>
+<p>Questa pagina è stata spostata: <a href="${href}">vai alla nuova pagina</a>.</p>
+</body>
+</html>
+`,
+    )
+    count++
+  }
+  console.log(`redirects: ${count} stub generati da redirects.json`)
+}
 
 // ── Add pages here ──────────────────────────────────────────────────────────
 const articoli = [
@@ -162,6 +212,12 @@ export default defineConfig({
   base: '/',
   cleanUrls: true,
 
+  sitemap: { hostname: SITE_URL },
+
+  buildEnd(siteConfig) {
+    writeRedirectStubs(siteConfig.outDir)
+  },
+
   head: [
     ['link', { rel: 'icon', href: '/images/favicon.svg', type: 'image/svg+xml' }],
   ],
@@ -240,6 +296,13 @@ export default defineConfig({
     outline: {
       level: [2, 3],
       label: 'In questa pagina',
+    },
+
+    notFound: {
+      title: 'Pagina non trovata',
+      quote: 'La pagina che cerchi non esiste più o è stata spostata. Usa il menu o la ricerca per trovare la guida.',
+      linkText: 'Torna alla home',
+      linkLabel: 'Torna alla home',
     },
 
     returnToTopLabel: 'Torna su',

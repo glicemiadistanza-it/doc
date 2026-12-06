@@ -210,9 +210,9 @@ La pagina Nightscout mostra la glicemia con trend, insulina attiva, carboidrati,
 Usando l'app xDrip puoi visualizzare le glicemie direttamente su alcuni smartwatch senza usare Nightscout. Il collegamento funziona sia sul telefono principale sia per chi usa xDrip come follower.
 
 - **Android Wear 2**: [guida per Android Wear OS](../xdrip/dexcom-xdrip-on-wear-watch)
-- **Sony Smartwatch 3 (SWR50)**: [`https://www.glicemiadistanza.it/sony-smartwatch-3-e-xdrip/`](https://www.glicemiadistanza.it/sony-smartwatch-3-e-xdrip/)
+- **Sony Smartwatch 3 (SWR50)**: [guida alla glicemia al polso](../../articles/glicemia-al-polso)
 - **Fitbit Versa e Ionic** (anche per Nightscout): [guida Fitbit Versa e Ionic](../fitbit/fitbit-le-glicemie-di-dexcom-spike-xdrip-o-nightscout-su-smartwach-versa-e-ionic)
-- **Samsung Watch** (anche per Nightscout): [`https://www.glicemiadistanza.it/g-watch-per-smartwatch-samsung/`](https://www.glicemiadistanza.it/g-watch-per-smartwatch-samsung/)
+- **Samsung Watch** (anche per Nightscout): [guida alla glicemia al polso](../../articles/glicemia-al-polso)
 - **MiBand**: [guida Xiaomi MiBand con xDrip](../xiaomi/xiaomi-miband-con-xdrip)
 - **Amazfit**: [guida Amazfit con xDrip](../amazfit/amazfit-con-xdrip) — [guida Amazfit Bip/Bip Lite](../amazfit/amazfit-bip-lite-con-xdrip)
 
